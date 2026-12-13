@@ -1,0 +1,4 @@
+# Stable-only toolchain, pinned explicitly (spec: toolchain configuration).
+# std::simd/portable_simd is nightly-only and must not be required (ADR-0001).
+[toolchain]
+channel = "1.99.1"
