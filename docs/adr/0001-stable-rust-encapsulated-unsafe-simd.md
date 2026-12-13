@@ -1,0 +1,3 @@
+# Stable Rust, with encapsulated `unsafe` SIMD shims
+
+The plan required `std::simd` (nightly-only, verified failing on stable rustc 1.99.1) together with a blanket no-`unsafe` rule — an impossible combination, since stable explicit SIMD (`std::arch`) is `unsafe`. We target stable Rust exclusively and permit `unsafe` only inside small, encapsulated SIMD shims with scalar fallbacks, where it is unavoidable for performance and the payoff strongly outweighs the risk; everything else stays safe. This keeps {stdlib-only, stable, real SIMD} simultaneously, at the cost of a narrow, auditable exception to the no-`unsafe` rule, including on heterogeneous-core scheduling (fixed partitioning keeps results reproducible regardless of which core runs a tile).

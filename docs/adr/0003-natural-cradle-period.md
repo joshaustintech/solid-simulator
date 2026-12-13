@@ -1,0 +1,3 @@
+# The cradle's natural period is canonical; choreography follows it
+
+A 300 mm Newton's Cradle suspension physically impacts every ~0.55 s (period ~1.10 s), not the plan's assumed 60 BPM one-second beat (which would need ~0.99 m of wire). We keep honest desk-scale physics with no gravity/length fudging and derive the music from measured impacts: one impact triggers one note, velocity from actual impact speed, so tempo and the natural decrescendo are consequences of the simulation rather than imposed quantities. Tempting as tempo-fudging was for musical convenience, it would have falsified every downstream physics claim for zero perceptual gain.

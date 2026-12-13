@@ -1,0 +1,3 @@
+# One template piano action drives audio-rate modal strings
+
+Physics simulates one canonical concert grand action template cloned across 88 keys (per-note scaling only for hammer mass, bass/treble section differences and string spec), because 88 individually regulated actions would require inventing thousands of unmeasured parameters, and physical fidelity ranks last where it is inaudible. Strings and soundboard are audio-rate modal banks excited by physics-derived hammer/damper/bridge events, not XPBD chains at 240 Hz: at that rate Nyquist is 120 Hz, far below middle C, so the plan's physics-rate strings could never have sounded the notes they modelled.
